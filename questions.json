@@ -1,0 +1,210 @@
+{
+  "general": [
+    {
+      "answer": 1,
+      "options": [
+        "Seoul",
+        "Tokyo",
+        "Beijing",
+        "Bangkok"
+      ],
+      "question": "What is the capital of Japan?"
+    },
+    {
+      "answer": 2,
+      "options": [
+        "Venus",
+        "Jupiter",
+        "Mars",
+        "Saturn"
+      ],
+      "question": "Which planet is known as the Red Planet?"
+    },
+    {
+      "answer": 1,
+      "options": [
+        "Five",
+        "Six",
+        "Seven",
+        "Eight"
+      ],
+      "question": "How many sides does a hexagon have?"
+    },
+    {
+      "answer": 3,
+      "options": [
+        "Atlantic",
+        "Indian",
+        "Arctic",
+        "Pacific"
+      ],
+      "question": "Which is the largest ocean on Earth?"
+    },
+    {
+      "answer": 1,
+      "options": [
+        "Tomato",
+        "Avocado",
+        "Onion",
+        "Pepper"
+      ],
+      "question": "What is the main ingredient in guacamole?"
+    }
+  ],
+  "movies": [
+    {
+      "answer": 1,
+      "options": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Christopher Nolan",
+        "Ridley Scott"
+      ],
+      "question": "Who directed the movie 'Titanic' (1997)?"
+    },
+    {
+      "answer": 1,
+      "options": [
+        "Moana",
+        "Frozen",
+        "Tangled",
+        "Brave"
+      ],
+      "question": "Which animated film features a snowman named Olaf?"
+    },
+    {
+      "answer": 1,
+      "options": [
+        "Buzz",
+        "Woody",
+        "Rex",
+        "Slinky"
+      ],
+      "question": "What is the name of the toy cowboy in 'Toy Story'?"
+    },
+    {
+      "answer": 1,
+      "options": [
+        "The Hunger Games",
+        "Harry Potter",
+        "Percy Jackson",
+        "Narnia"
+      ],
+      "question": "Which film series features a school called Hogwarts?"
+    },
+    {
+      "answer": 1,
+      "options": [
+        "Scar",
+        "Mufasa",
+        "Timon",
+        "Rafiki"
+      ],
+      "question": "In 'The Lion King', what is the name of Simba's father?"
+    }
+  ],
+  "sports": [
+    {
+      "answer": 2,
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "question": "How many players of one football (soccer) team are on the field at once?"
+    },
+    {
+      "answer": 1,
+      "options": [
+        "Tennis",
+        "Basketball",
+        "Golf",
+        "Cricket"
+      ],
+      "question": "In which sport would you perform a slam dunk?"
+    },
+    {
+      "answer": 2,
+      "options": [
+        "Every 2 years",
+        "Every 3 years",
+        "Every 4 years",
+        "Every 5 years"
+      ],
+      "question": "How often are the Summer Olympic Games held?"
+    },
+    {
+      "answer": 2,
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "question": "In cricket, how many balls are in one over?"
+    },
+    {
+      "answer": 1,
+      "options": [
+        "Squash",
+        "Badminton",
+        "Table tennis",
+        "Volleyball"
+      ],
+      "question": "Which sport uses a shuttlecock?"
+    }
+  ],
+  "tech": [
+    {
+      "answer": 0,
+      "options": [
+        "Central Processing Unit",
+        "Computer Personal Unit",
+        "Central Program Utility",
+        "Core Processing Utility"
+      ],
+      "question": "What does 'CPU' stand for?"
+    },
+    {
+      "answer": 1,
+      "options": [
+        "HTML",
+        "CSS",
+        "SQL",
+        "Python"
+      ],
+      "question": "Which language is mainly used to style web pages?"
+    },
+    {
+      "answer": 1,
+      "options": [
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "question": "How many bits are in a byte?"
+    },
+    {
+      "answer": 0,
+      "options": [
+        "World Wide Web",
+        "Web World Window",
+        "World Web Wire",
+        "Wide World Web"
+      ],
+      "question": "What does 'www' stand for in a web address?"
+    },
+    {
+      "question": "Which animal shares its name with the Python programming language?",
+      "options": [
+        "A snake",
+        "A spider",
+        "A fox",
+        "A penguin"
+      ],
+      "answer": 0
+    }
+  ]
+}
